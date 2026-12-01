@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-01T00:45:26",
+  "universe_size": 2266,
+  "catalyst_flagged": 48,
+  "excluded_held": [
+    "LIND",
+    "SMMT"
+  ],
+  "shortlist": [
+    {
+      "symbol": "HCAI",
+      "sector": "Machinery",
+      "close": 3.7,
+      "rel_volume": 1005.1363274462577,
+      "pct_change": 54.166666666666686,
+      "ma_distance": 36.556812247300705,
+      "score": 65.51806765918414,
+      "catalyst": null
+    },
+    {
+      "symbol": "RETO",
+      "sector": "Construction",
+      "close": 11.85,
+      "rel_volume": 24.372820092826924,
+      "pct_change": 116.24087591240873,
+      "ma_distance": 156.5379286456529,
+      "score": 42.78277989177309,
+      "catalyst": null
+    },
+    {
+      "symbol": "APUS",
+      "sector": "Biotechnology",
+      "close": 4.22,
+      "rel_volume": 11.64511327475434,
+      "pct_change": 80.34188034188034,
+      "ma_distance": 77.29230122886253,
+      "score": 27.509579692683463,
+      "catalyst": null
+    },
+    {
+      "symbol": "MPU",
+      "sector": "Media",
+      "close": 6.41,
+      "rel_volume": 0.4748180483064237,
+      "pct_change": -10.724233983286902,
+      "ma_distance": 147.8252464720665,
+      "score": 18.829261692737262,
+      "catalyst": {
+        "date": "2026-12-03",
+        "hour": "",
+        "days_until": 2
+      }
+    },
+    {
+      "symbol": "CBIO",
+      "sector": "Biotechnology",
+      "close": 18.97,
+      "rel_volume": 18.37886108903877,
+      "pct_change": 45.3083109919571,
+      "ma_distance": 41.52491793494478,
+      "score": 17.620003820612713,
+      "catalyst": null
+    },
+    {
+      "symbol": "BNAI",
+      "sector": "Technology",
+      "close": 10.73,
+      "rel_volume": 1.0745904613044717,
+      "pct_change": 14.392324093816628,
+      "ma_distance": 124.40656697689015,
+      "score": 14.967732622322675,
+      "catalyst": null
+    },
+    {
+      "symbol": "CABO",
+      "sector": "Media",
+      "close": 3.08,
+      "rel_volume": 4.39512156577079,
+      "pct_change": 48.79227053140098,
+      "ma_distance": -11.16238823190078,
+      "score": 14.607748079748808,
+      "catalyst": null
+    },
+    {
+      "symbol": "GDHG",
+      "sector": "Hotels, Restaurants & Leisure",
+      "close": 4.52,
+      "rel_volume": 0.6713093431281264,
+      "pct_change": -10.742496050552933,
+      "ma_distance": -91.90753100919534,
+      "score": 11.28337490294909,
+      "catalyst": null
+    },
+    {
+      "symbol": "JAGX",
+      "sector": "Pharmaceuticals",
+      "close": 7.71,
+      "rel_volume": 0.31025826381199395,
+      "pct_change": -37.06122448979592,
+      "ma_distance": -38.261471875337826,
+      "score": 11.010570531109401,
+      "catalyst": null
+    },
+    {
+      "symbol": "ARQQ",
+      "sector": "Technology",
+      "close": 16.34,
+      "rel_volume": 5.881322668774161,
+      "pct_change": 18.70686523792226,
+      "ma_distance": 19.656554931072982,
+      "score": 9.800164836218686,
+      "catalyst": null
+    },
+    {
+      "symbol": "TARA",
+      "sector": "Biotechnology",
+      "close": 3.08,
+      "rel_volume": 10.584610493614276,
+      "pct_change": 12.408759124087585,
+      "ma_distance": 26.488706365503077,
+      "score": 9.498517657029769,
+      "catalyst": null
+    },
+    {
+      "symbol": "AEHL",
+      "sector": "Media",
+      "close": 13.0,
+      "rel_volume": 4.796410853704434,
+      "pct_change": 0.7751937984496096,
+      "ma_distance": 43.66625224478519,
+      "score": 8.706702447391887,
+      "catalyst": null
+    },
+    {
+      "symbol": "CSIQ",
+      "sector": "Semiconductors",
+      "close": 5.05,
+      "rel_volume": 1.1662287786246932,
+      "pct_change": -8.181818181818185,
+      "ma_distance": -41.432299217164385,
+      "score": 7.7828876544650765,
+      "catalyst": {
+        "date": "2026-12-03",
+        "hour": "bmo",
+        "days_until": 2
+      }
+    },
+    {
+      "symbol": "GRML",
+      "sector": "Biotechnology",
+      "close": 3.63,
+      "rel_volume": 3.6594306785690582,
+      "pct_change": 20.999999999999996,
+      "ma_distance": 0.9034051424600348,
+      "score": 7.767223309538295,
+      "catalyst": null
+    },
+    {
+      "symbol": "TGLS",
+      "sector": "Building",
+      "close": 56.13,
+      "rel_volume": 8.633199101863177,
+      "pct_change": -5.4254422914911515,
+      "ma_distance": 19.89234679710362,
+      "score": 7.640955192546331,
+      "catalyst": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "at_et": "2026-11-30T19:44:59-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": false
+      }
+    },
+    {
+      "at_et": "2026-11-30T19:45:26-05:00",
+      "type": "daily_scan",
+      "detail": {
+        "ok": true,
+        "shortlist": [
+          "HCAI",
+          "RETO",
+          "APUS",
+          "MPU",
+          "CBIO",
+          "BNAI",
+          "CABO",
+          "GDHG",
+          "JAGX",
+          "ARQQ",
+          "TARA",
+          "AEHL",
+          "CSIQ",
+          "GRML",
+          "TGLS"
+        ]
+      }
+    },
+    {
+      "at_et": "2026-11-30T19:45:26-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": false,
+        "exec_done": false,
+        "daily_scan_done": true
+      }
+    }
+  ]
+}
