@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "events": [
+    {
+      "at_et": "2026-12-02T04:52:25-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": false
+      }
+    }
+  ]
+}

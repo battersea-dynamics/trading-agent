@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-04T20:09:58",
+  "universe_size": 2211,
+  "catalyst_flagged": 8,
+  "excluded_held": [
+    "S"
+  ],
+  "shortlist": [
+    {
+      "symbol": "EHGO",
+      "sector": "Commercial Services & Supplies",
+      "close": 3.02,
+      "rel_volume": 660.805948438498,
+      "pct_change": 54.871794871794876,
+      "ma_distance": 99.04432361179765,
+      "score": 69.81381243710238,
+      "catalyst": null
+    },
+    {
+      "symbol": "GOVX",
+      "sector": "Biotechnology",
+      "close": 11.65,
+      "rel_volume": 25.64427496218872,
+      "pct_change": 115.34195933456562,
+      "ma_distance": 351.94452526428086,
+      "score": 57.10302762775905,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 3.66,
+      "rel_volume": 22.57991753407897,
+      "pct_change": 57.758620689655196,
+      "ma_distance": -20.125703810396757,
+      "score": 19.760054103020334,
+      "catalyst": null
+    },
+    {
+      "symbol": "JAGX",
+      "sector": "Pharmaceuticals",
+      "close": 8.0934,
+      "rel_volume": 13.557023671328041,
+      "pct_change": 54.16000000000002,
+      "ma_distance": -13.185628549822193,
+      "score": 17.83561212940124,
+      "catalyst": null
+    },
+    {
+      "symbol": "EZGO",
+      "sector": "Automobiles",
+      "close": 5.84,
+      "rel_volume": 0.46785020204143146,
+      "pct_change": 11.02661596958175,
+      "ma_distance": 197.23429595170958,
+      "score": 17.342713602387178,
+      "catalyst": null
+    },
+    {
+      "symbol": "SXTC",
+      "sector": "Pharmaceuticals",
+      "close": 3.4901,
+      "rel_volume": 91.8287895681662,
+      "pct_change": 12.58387096774193,
+      "ma_distance": 21.44758590691604,
+      "score": 14.90917034568279,
+      "catalyst": null
+    },
+    {
+      "symbol": "BYND",
+      "sector": "Food Products",
+      "close": 7.92,
+      "rel_volume": 3.5685348050872547,
+      "pct_change": 21.846153846153847,
+      "ma_distance": 54.55166357693435,
+      "score": 12.523269813676503,
+      "catalyst": null
+    },
+    {
+      "symbol": "QXL",
+      "sector": "Media",
+      "close": 4.86,
+      "rel_volume": 2.78865586950089,
+      "pct_change": 16.54676258992807,
+      "ma_distance": 71.88328912466847,
+      "score": 11.49017356227193,
+      "catalyst": null
+    },
+    {
+      "symbol": "BNAI",
+      "sector": "Technology",
+      "close": 12.5803,
+      "rel_volume": 0.43301305255769085,
+      "pct_change": 21.43146718146718,
+      "ma_distance": 89.83401237362305,
+      "score": 11.402650795289281,
+      "catalyst": null
+    },
+    {
+      "symbol": "LAES",
+      "sector": "Semiconductors",
+      "close": 3.41,
+      "rel_volume": 1.6915238166042965,
+      "pct_change": -3.3994334277620304,
+      "ma_distance": 128.46805802150683,
+      "score": 10.996540606554188,
+      "catalyst": null
+    },
+    {
+      "symbol": "ARQQ",
+      "sector": "Technology",
+      "close": 24.97,
+      "rel_volume": 2.8670646601865277,
+      "pct_change": -4.145873320537435,
+      "ma_distance": 71.6269159392398,
+      "score": 10.68859063663747,
+      "catalyst": {
+        "date": "2026-12-07",
+        "hour": "amc",
+        "days_until": 3
+      }
+    },
+    {
+      "symbol": "ATRC",
+      "sector": "Health Care",
+      "close": 66.25,
+      "rel_volume": 2.6635170489343656,
+      "pct_change": 24.319759804841436,
+      "ma_distance": 18.285617361650452,
+      "score": 8.875017499777332,
+      "catalyst": null
+    },
+    {
+      "symbol": "CHPT",
+      "sector": "Electrical Equipment",
+      "close": 9.7168,
+      "rel_volume": 10.698697929581952,
+      "pct_change": 15.127962085308056,
+      "ma_distance": -4.446848264332788,
+      "score": 8.69839440149606,
+      "catalyst": null
+    },
+    {
+      "symbol": "ALVO",
+      "sector": "Biotechnology",
+      "close": 4.055,
+      "rel_volume": 5.657938756988753,
+      "pct_change": 14.872521246458922,
+      "ma_distance": -5.549408955919173,
+      "score": 8.373040046212566,
+      "catalyst": null
+    },
+    {
+      "symbol": "CCTG",
+      "sector": "Electrical Equipment",
+      "close": 12.45,
+      "rel_volume": 0.6945097674278227,
+      "pct_change": 1.1372867587327278,
+      "ma_distance": 101.87934263545779,
+      "score": 7.996603246204215,
+      "catalyst": null
+    }
+  ]
+}

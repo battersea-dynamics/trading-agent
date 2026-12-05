@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-03T09:14:46-05:00",
+  "session_date": "2026-12-03",
+  "universe_size": 2272,
+  "phase1_active": 100,
+  "shortlist": [
+    {
+      "symbol": "SGHC",
+      "prev_close": 10.53,
+      "last_pm_price": 11.32,
+      "pm_gap_pct": 7.5,
+      "pm_volume": 332070,
+      "avg_pm_volume": 291,
+      "rel_pm_volume": 1138.53,
+      "score": 14.333
+    },
+    {
+      "symbol": "ARQQ",
+      "prev_close": 18.725,
+      "last_pm_price": 26.5165,
+      "pm_gap_pct": 41.61,
+      "pm_volume": 1051212,
+      "avg_pm_volume": 33928,
+      "rel_pm_volume": 30.98,
+      "score": 8.041
+    },
+    {
+      "symbol": "LAES",
+      "prev_close": 3.01,
+      "last_pm_price": 4.0602,
+      "pm_gap_pct": 34.89,
+      "pm_volume": 50798500,
+      "avg_pm_volume": 5200997,
+      "rel_pm_volume": 9.77,
+      "score": 7.456
+    },
+    {
+      "symbol": "BLBD",
+      "prev_close": 57.77,
+      "last_pm_price": 43.2,
+      "pm_gap_pct": -25.22,
+      "pm_volume": 117930,
+      "avg_pm_volume": 737,
+      "rel_pm_volume": 159.91,
+      "score": 7.183
+    },
+    {
+      "symbol": "VSXY",
+      "prev_close": 96.63,
+      "last_pm_price": 78.0,
+      "pm_gap_pct": -19.28,
+      "pm_volume": 789186,
+      "avg_pm_volume": 4135,
+      "rel_pm_volume": 190.81,
+      "score": 6.882
+    },
+    {
+      "symbol": "DXCM",
+      "prev_close": 85.09,
+      "last_pm_price": 74.06,
+      "pm_gap_pct": -12.96,
+      "pm_volume": 277695,
+      "avg_pm_volume": 2255,
+      "rel_pm_volume": 123.12,
+      "score": 5.695
+    },
+    {
+      "symbol": "LSCC",
+      "prev_close": 121.92,
+      "last_pm_price": 138.34,
+      "pm_gap_pct": 13.47,
+      "pm_volume": 259635,
+      "avg_pm_volume": 5307,
+      "rel_pm_volume": 48.92,
+      "score": 5.506
+    },
+    {
+      "symbol": "NTSK",
+      "prev_close": 28.32,
+      "last_pm_price": 31.9592,
+      "pm_gap_pct": 12.85,
+      "pm_volume": 447224,
+      "avg_pm_volume": 57630,
+      "rel_pm_volume": 7.76,
+      "score": 5.367
+    },
+    {
+      "symbol": "AI",
+      "prev_close": 10.97,
+      "last_pm_price": 9.03,
+      "pm_gap_pct": -17.68,
+      "pm_volume": 368329,
+      "avg_pm_volume": 19961,
+      "rel_pm_volume": 18.45,
+      "score": 5.333
+    },
+    {
+      "symbol": "MSTR",
+      "prev_close": 83.97,
+      "last_pm_price": 70.2345,
+      "pm_gap_pct": -16.36,
+      "pm_volume": 17049828,
+      "avg_pm_volume": 1389517,
+      "rel_pm_volume": 12.27,
+      "score": 5.26
+    },
+    {
+      "symbol": "GLXY",
+      "prev_close": 12.44,
+      "last_pm_price": 10.4408,
+      "pm_gap_pct": -16.07,
+      "pm_volume": 1477667,
+      "avg_pm_volume": 163057,
+      "rel_pm_volume": 9.06,
+      "score": 5.26
+    },
+    {
+      "symbol": "ASST",
+      "prev_close": 14.64,
+      "last_pm_price": 12.34,
+      "pm_gap_pct": -15.71,
+      "pm_volume": 5466609,
+      "avg_pm_volume": 389622,
+      "rel_pm_volume": 14.03,
+      "score": 5.183
+    }
+  ]
+}
