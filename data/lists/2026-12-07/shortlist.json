@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-08T01:02:21",
+  "universe_size": 2217,
+  "catalyst_flagged": 29,
+  "excluded_held": [
+    "LAES"
+  ],
+  "shortlist": [
+    {
+      "symbol": "JLHL",
+      "sector": "Construction",
+      "close": 9.42,
+      "rel_volume": 403.01912818974057,
+      "pct_change": 122.85308729595457,
+      "ma_distance": 83.7475129715601,
+      "score": 77.9463331418411,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 32.05,
+      "rel_volume": 2.177654708100273,
+      "pct_change": -175.0058506903815,
+      "ma_distance": -175.22591245159018,
+      "score": 47.40096459968734,
+      "catalyst": null
+    },
+    {
+      "symbol": "VEEA",
+      "sector": "Technology",
+      "close": 7.19,
+      "rel_volume": 129.3565047891161,
+      "pct_change": 28.16399286987522,
+      "ma_distance": 42.29874820642224,
+      "score": 27.4271074753794,
+      "catalyst": null
+    },
+    {
+      "symbol": "BKV",
+      "sector": "Energy",
+      "close": 11.44,
+      "rel_volume": 11.51000949551241,
+      "pct_change": -35.76642335766424,
+      "ma_distance": -37.48804677467829,
+      "score": 14.651214170056333,
+      "catalyst": null
+    },
+    {
+      "symbol": "MOD",
+      "sector": "Building",
+      "close": 189.06,
+      "rel_volume": 4.026076186799103,
+      "pct_change": 32.589943193772356,
+      "ma_distance": 46.58484297527071,
+      "score": 14.636871653001014,
+      "catalyst": null
+    },
+    {
+      "symbol": "CCTG",
+      "sector": "Electrical Equipment",
+      "close": 14.31,
+      "rel_volume": 0.4186022511611641,
+      "pct_change": 17.77777777777778,
+      "ma_distance": 120.2029683544791,
+      "score": 14.375746716683953,
+      "catalyst": null
+    },
+    {
+      "symbol": "EZGO",
+      "sector": "Automobiles",
+      "close": 5.25,
+      "rel_volume": 0.0396048830376959,
+      "pct_change": -6.749555950266428,
+      "ma_distance": 142.96837940090938,
+      "score": 14.071765913672436,
+      "catalyst": null
+    },
+    {
+      "symbol": "GOVX",
+      "sector": "Biotechnology",
+      "close": 4.06,
+      "rel_volume": 0.5416389133108584,
+      "pct_change": -51.14320096269556,
+      "ma_distance": 44.81122822035558,
+      "score": 12.705825332448269,
+      "catalyst": null
+    },
+    {
+      "symbol": "KXIN",
+      "sector": "Retail",
+      "close": 4.56,
+      "rel_volume": 0.21632885484311024,
+      "pct_change": 32.558139534883715,
+      "ma_distance": 68.17259819288215,
+      "score": 12.197719549579796,
+      "catalyst": null
+    },
+    {
+      "symbol": "BNAI",
+      "sector": "Technology",
+      "close": 14.13,
+      "rel_volume": 0.368116278801954,
+      "pct_change": 13.402889245585872,
+      "ma_distance": 100.83860422144836,
+      "score": 11.862811078426008,
+      "catalyst": null
+    },
+    {
+      "symbol": "YMAT",
+      "sector": "Leisure Products",
+      "close": 4.16,
+      "rel_volume": 9.015748682823117,
+      "pct_change": -7.142857142857148,
+      "ma_distance": -52.77235366241315,
+      "score": 10.841384367218215,
+      "catalyst": null
+    },
+    {
+      "symbol": "BHF",
+      "sector": "Insurance",
+      "close": 35.76,
+      "rel_volume": 9.356753755304153,
+      "pct_change": -18.31886706258566,
+      "ma_distance": -16.528559090590797,
+      "score": 9.497928225475555,
+      "catalyst": null
+    },
+    {
+      "symbol": "PBLS",
+      "sector": "Biotechnology",
+      "close": 36.56,
+      "rel_volume": 6.757599429249356,
+      "pct_change": -12.702960840496658,
+      "ma_distance": 14.548901038647719,
+      "score": 8.07323279910401,
+      "catalyst": null
+    },
+    {
+      "symbol": "CHPT",
+      "sector": "Electrical Equipment",
+      "close": 7.46,
+      "rel_volume": 2.458815476614043,
+      "pct_change": -20.638297872340427,
+      "ma_distance": -26.072738083440683,
+      "score": 7.688178346342513,
+      "catalyst": null
+    },
+    {
+      "symbol": "OCS",
+      "sector": "Pharmaceuticals",
+      "close": 8.98,
+      "rel_volume": 19.556428950057235,
+      "pct_change": -0.663716814159278,
+      "ma_distance": 13.901572805682394,
+      "score": 7.661709940551405,
+      "catalyst": null
+    }
+  ]
+}
