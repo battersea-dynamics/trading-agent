@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-12-08T22:53:39",
+  "universe_size": 2217,
+  "catalyst_flagged": 29,
+  "excluded_held": [
+    "IP"
+  ],
+  "shortlist": [
+    {
+      "symbol": "IMUX",
+      "sector": "Biotechnology",
+      "close": 1.08,
+      "rel_volume": 79.39527725544353,
+      "pct_change": -85.97402597402596,
+      "ma_distance": -86.91067749363714,
+      "score": 78.33975033842493,
+      "catalyst": null
+    },
+    {
+      "symbol": "EZGO",
+      "sector": "Automobiles",
+      "close": 6.38,
+      "rel_volume": 0.07877931215124426,
+      "pct_change": 21.523809523809522,
+      "ma_distance": 172.9382573448412,
+      "score": 22.672116660793698,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 5.28,
+      "rel_volume": 6.617716942630054,
+      "pct_change": 47.486033519553075,
+      "ma_distance": 30.97836872395317,
+      "score": 22.438255807399546,
+      "catalyst": null
+    },
+    {
+      "symbol": "COGT",
+      "sector": "Biotechnology",
+      "close": 26.2,
+      "rel_volume": 7.02930326924407,
+      "pct_change": -31.894983103717184,
+      "ma_distance": -20.13473453182037,
+      "score": 17.423460636344707,
+      "catalyst": null
+    },
+    {
+      "symbol": "VEEA",
+      "sector": "Technology",
+      "close": 3.68,
+      "rel_volume": 2.1441828966280783,
+      "pct_change": -48.817802503477054,
+      "ma_distance": -28.789124860916253,
+      "score": 16.957512911320435,
+      "catalyst": null
+    },
+    {
+      "symbol": "ANNX",
+      "sector": "Biotechnology",
+      "close": 2.36,
+      "rel_volume": 3.1691800612408714,
+      "pct_change": -30.58823529411765,
+      "ma_distance": -35.07565337001377,
+      "score": 15.102089799164123,
+      "catalyst": null
+    },
+    {
+      "symbol": "LAES",
+      "sector": "Semiconductors",
+      "close": 2.93,
+      "rel_volume": 1.6772045552251773,
+      "pct_change": -21.236559139784948,
+      "ma_distance": 70.39341688232388,
+      "score": 13.16324780516572,
+      "catalyst": null
+    },
+    {
+      "symbol": "YEXT",
+      "sector": "Technology",
+      "close": 8.8,
+      "rel_volume": 4.08777467923133,
+      "pct_change": 13.84217335058215,
+      "ma_distance": 16.28675256029073,
+      "score": 13.149219462309858,
+      "catalyst": {
+        "date": "2026-12-08",
+        "hour": "bmo",
+        "days_until": 0
+      }
+    },
+    {
+      "symbol": "SAIL",
+      "sector": "Technology",
+      "close": 26.19,
+      "rel_volume": 4.438905412420038,
+      "pct_change": 11.11582520152737,
+      "ma_distance": 17.00060309589226,
+      "score": 12.731910368308174,
+      "catalyst": {
+        "date": "2026-12-08",
+        "hour": "bmo",
+        "days_until": 0
+      }
+    },
+    {
+      "symbol": "IVA",
+      "sector": "Biotechnology",
+      "close": 2.97,
+      "rel_volume": 7.457264980033224,
+      "pct_change": -11.607142857142847,
+      "ma_distance": -16.841663166736666,
+      "score": 12.255598212036322,
+      "catalyst": null
+    },
+    {
+      "symbol": "CCTG",
+      "sector": "Electrical Equipment",
+      "close": 11.94,
+      "rel_volume": 0.06737018954844388,
+      "pct_change": -16.56184486373166,
+      "ma_distance": 72.91692312148355,
+      "score": 11.626395734372174,
+      "catalyst": null
+    },
+    {
+      "symbol": "SENS",
+      "sector": "Health Care",
+      "close": 12.08,
+      "rel_volume": 2.0393332709636547,
+      "pct_change": 27.15789473684211,
+      "ma_distance": 28.630374018368173,
+      "score": 11.579052761128974,
+      "catalyst": null
+    },
+    {
+      "symbol": "GDDY",
+      "sector": "Technology",
+      "close": 100.4,
+      "rel_volume": 12.737837233174073,
+      "pct_change": -0.06967253906638118,
+      "ma_distance": -4.749255260611338,
+      "score": 11.342688311575685,
+      "catalyst": null
+    },
+    {
+      "symbol": "BKV",
+      "sector": "Energy",
+      "close": 11.75,
+      "rel_volume": 5.6447765186256875,
+      "pct_change": 2.709790209790214,
+      "ma_distance": -34.70408446790774,
+      "score": 10.908030998917315,
+      "catalyst": null
+    },
+    {
+      "symbol": "DBI",
+      "sector": "Retail",
+      "close": 4.38,
+      "rel_volume": 5.423672716619776,
+      "pct_change": 6.829268292682933,
+      "ma_distance": -24.567295272539393,
+      "score": 10.84309899970724,
+      "catalyst": null
+    }
+  ]
+}
