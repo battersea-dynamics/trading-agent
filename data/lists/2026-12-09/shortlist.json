@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-10T02:01:33",
+  "universe_size": 2212,
+  "catalyst_flagged": 7,
+  "excluded_held": [
+    "NAVN",
+    "NUS"
+  ],
+  "shortlist": [
+    {
+      "symbol": "XHG",
+      "sector": "Insurance",
+      "close": 7.92,
+      "rel_volume": 4703.023598899763,
+      "pct_change": 146.72897196261684,
+      "ma_distance": 137.85569487198742,
+      "score": 93.50799849880967,
+      "catalyst": null
+    },
+    {
+      "symbol": "MBX",
+      "sector": "Pharmaceuticals",
+      "close": 80.38,
+      "rel_volume": 13.644368464303707,
+      "pct_change": 64.07430087773012,
+      "ma_distance": 42.399064609279485,
+      "score": 20.91437603902542,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 31.21,
+      "rel_volume": 1.4888510521270935,
+      "pct_change": 1.4959349593495963,
+      "ma_distance": -189.29261140118732,
+      "score": 18.82146306915805,
+      "catalyst": null
+    },
+    {
+      "symbol": "BNAI",
+      "sector": "Technology",
+      "close": 16.96,
+      "rel_volume": 0.6628184581664206,
+      "pct_change": 37.43922204213939,
+      "ma_distance": 114.2631545701472,
+      "score": 18.22958215236621,
+      "catalyst": null
+    },
+    {
+      "symbol": "MOD",
+      "sector": "Building",
+      "close": 251.0,
+      "rel_volume": 10.415577721257993,
+      "pct_change": 22.696387544605763,
+      "ma_distance": 81.20127057464624,
+      "score": 16.349165330288308,
+      "catalyst": null
+    },
+    {
+      "symbol": "AVAV",
+      "sector": "Aerospace & Defense",
+      "close": 140.05,
+      "rel_volume": 6.997961663691163,
+      "pct_change": 33.83983180428135,
+      "ma_distance": 34.984048654014835,
+      "score": 14.09357431114532,
+      "catalyst": null
+    },
+    {
+      "symbol": "EZGO",
+      "sector": "Automobiles",
+      "close": 5.72,
+      "rel_volume": 0.10727989463238498,
+      "pct_change": -10.344827586206899,
+      "ma_distance": 122.99977583064492,
+      "score": 14.079701524746339,
+      "catalyst": null
+    },
+    {
+      "symbol": "CHWY",
+      "sector": "Retail",
+      "close": 26.38,
+      "rel_volume": 6.762791085296698,
+      "pct_change": 28.245017015070484,
+      "ma_distance": 27.261324714168556,
+      "score": 12.23018286458673,
+      "catalyst": null
+    },
+    {
+      "symbol": "YMAT",
+      "sector": "Leisure Products",
+      "close": 3.36,
+      "rel_volume": 2.681729200940028,
+      "pct_change": -19.230769230769237,
+      "ma_distance": -58.56660172145906,
+      "score": 11.978581534079874,
+      "catalyst": null
+    },
+    {
+      "symbol": "PLAB",
+      "sector": "Semiconductors",
+      "close": 19.5,
+      "rel_volume": 7.640701330198389,
+      "pct_change": -22.92490118577075,
+      "ma_distance": -26.62759743008456,
+      "score": 11.659712541651666,
+      "catalyst": null
+    },
+    {
+      "symbol": "MAMA",
+      "sector": "Food Products",
+      "close": 9.05,
+      "rel_volume": 16.49990257948438,
+      "pct_change": -23.82154882154882,
+      "ma_distance": -23.447809169345277,
+      "score": 11.62143477198791,
+      "catalyst": null
+    },
+    {
+      "symbol": "BYND",
+      "sector": "Food Products",
+      "close": 8.76,
+      "rel_volume": 1.5296907008559895,
+      "pct_change": 23.380281690140848,
+      "ma_distance": 64.09103680809216,
+      "score": 11.078080997437056,
+      "catalyst": null
+    },
+    {
+      "symbol": "DNTH",
+      "sector": "Biotechnology",
+      "close": 98.09,
+      "rel_volume": 4.124841993705842,
+      "pct_change": 20.964360587002094,
+      "ma_distance": 8.25336739817793,
+      "score": 8.919875319582083,
+      "catalyst": null
+    },
+    {
+      "symbol": "DBI",
+      "sector": "Retail",
+      "close": 3.95,
+      "rel_volume": 3.4093293411599745,
+      "pct_change": -8.775981524249419,
+      "ma_distance": -29.754050256975685,
+      "score": 8.205373881702632,
+      "catalyst": null
+    },
+    {
+      "symbol": "ASPN",
+      "sector": "Chemicals",
+      "close": 4.48,
+      "rel_volume": 7.002381388251551,
+      "pct_change": -9.49494949494949,
+      "ma_distance": -13.085653312639442,
+      "score": 7.666830424803477,
+      "catalyst": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "events": [
+    {
+      "at_et": "2026-12-09T21:00:59-05:00",
+      "type": "session",
+      "detail": {
+        "open_et": "09:30",
+        "close_et": "16:00",
+        "submit_mode": false
+      }
+    },
+    {
+      "at_et": "2026-12-09T21:01:33-05:00",
+      "type": "daily_scan",
+      "detail": {
+        "ok": true,
+        "shortlist": [
+          "XHG",
+          "MBX",
+          "IP",
+          "BNAI",
+          "MOD",
+          "AVAV",
+          "EZGO",
+          "CHWY",
+          "YMAT",
+          "PLAB",
+          "MAMA",
+          "BYND",
+          "DNTH",
+          "DBI",
+          "ASPN"
+        ]
+      }
+    },
+    {
+      "at_et": "2026-12-09T21:01:33-05:00",
+      "type": "day_complete",
+      "detail": {
+        "premarket_done": false,
+        "exec_done": false,
+        "daily_scan_done": true
+      }
+    }
+  ]
+}
