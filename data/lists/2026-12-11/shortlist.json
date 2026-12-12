@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-12T04:54:16",
+  "universe_size": 2242,
+  "catalyst_flagged": 3,
+  "excluded_held": [
+    "ARTV"
+  ],
+  "shortlist": [
+    {
+      "symbol": "CABO",
+      "sector": "Media",
+      "close": 3.95,
+      "rel_volume": 80.85035132193849,
+      "pct_change": 168.70748299319732,
+      "ma_distance": 70.995670995671,
+      "score": 71.16652899152598,
+      "catalyst": null
+    },
+    {
+      "symbol": "FULC",
+      "sector": "Pharmaceuticals",
+      "close": 3.89,
+      "rel_volume": 1.883127477106328,
+      "pct_change": 0.25773195876289257,
+      "ma_distance": 695.5010224948876,
+      "score": 39.91812870172888,
+      "catalyst": null
+    },
+    {
+      "symbol": "SFIX",
+      "sector": "Retail",
+      "close": 3.45,
+      "rel_volume": 12.148139812391568,
+      "pct_change": 55.405405405405396,
+      "ma_distance": 35.002934846409715,
+      "score": 20.77088237708947,
+      "catalyst": null
+    },
+    {
+      "symbol": "FISN",
+      "sector": "Utilities",
+      "close": 5.1,
+      "rel_volume": 8.126413822713623,
+      "pct_change": 51.78571428571428,
+      "ma_distance": 60.66787430101599,
+      "score": 19.930541488176885,
+      "catalyst": null
+    },
+    {
+      "symbol": "CNL",
+      "sector": "Metals & Mining",
+      "close": 10.04,
+      "rel_volume": 28.630650555309696,
+      "pct_change": 1.825557809330626,
+      "ma_distance": -5.656831422664916,
+      "score": 15.405573106498869,
+      "catalyst": null
+    },
+    {
+      "symbol": "TUSK",
+      "sector": "Energy",
+      "close": 3.07,
+      "rel_volume": 27.824404160989538,
+      "pct_change": -3.4591194968553554,
+      "ma_distance": -1.5236567762630415,
+      "score": 15.260222746068802,
+      "catalyst": null
+    },
+    {
+      "symbol": "KRMD",
+      "sector": "Health Care",
+      "close": 3.19,
+      "rel_volume": 24.769609346430645,
+      "pct_change": -6.176470588235293,
+      "ma_distance": -9.400738426583356,
+      "score": 14.986304266892418,
+      "catalyst": null
+    },
+    {
+      "symbol": "DHX",
+      "sector": "Media",
+      "close": 4.16,
+      "rel_volume": 23.19860178262155,
+      "pct_change": 7.772020725388608,
+      "ma_distance": 4.918032786885253,
+      "score": 14.520872952094711,
+      "catalyst": null
+    },
+    {
+      "symbol": "TMCI",
+      "sector": "Health Care",
+      "close": 4.25,
+      "rel_volume": 24.85928560291932,
+      "pct_change": 5.198019801980197,
+      "ma_distance": -3.3102036173359153,
+      "score": 14.418911192575816,
+      "catalyst": null
+    },
+    {
+      "symbol": "KRSA",
+      "sector": "Biotechnology",
+      "close": 42.19,
+      "rel_volume": 20.81460964192561,
+      "pct_change": 6.783092887876487,
+      "ma_distance": 8.538499138174997,
+      "score": 13.595219239524159,
+      "catalyst": null
+    },
+    {
+      "symbol": "MEI",
+      "sector": "Electrical Equipment",
+      "close": 5.46,
+      "rel_volume": 5.902616192858999,
+      "pct_change": 26.096997690531175,
+      "ma_distance": -48.91706039201011,
+      "score": 13.392214591018845,
+      "catalyst": null
+    },
+    {
+      "symbol": "RH",
+      "sector": "Retail",
+      "close": 64.46,
+      "rel_volume": 7.282857845326925,
+      "pct_change": -22.607756033137242,
+      "ma_distance": -39.52556747552549,
+      "score": 12.840585258013245,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 30.31,
+      "rel_volume": 1.0271694453565872,
+      "pct_change": 2.6761517615176125,
+      "ma_distance": -210.5357207979286,
+      "score": 12.294643413780436,
+      "catalyst": null
+    },
+    {
+      "symbol": "INDP",
+      "sector": "Biotechnology",
+      "close": 4.01,
+      "rel_volume": 15.610901124495927,
+      "pct_change": 2.8205128205128176,
+      "ma_distance": 21.86597781492173,
+      "score": 11.537777040180607,
+      "catalyst": null
+    },
+    {
+      "symbol": "OBX",
+      "sector": "Biotechnology",
+      "close": 16.54,
+      "rel_volume": 14.041512171369943,
+      "pct_change": -6.076093128904033,
+      "ma_distance": 10.432315139375719,
+      "score": 10.973864687248764,
+      "catalyst": null
+    }
+  ]
+}
