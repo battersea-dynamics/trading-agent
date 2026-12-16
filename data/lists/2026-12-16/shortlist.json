@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-12-16T20:39:58",
+  "universe_size": 2243,
+  "catalyst_flagged": 16,
+  "excluded_held": [],
+  "shortlist": [
+    {
+      "symbol": "MB",
+      "sector": "Hotels, Restaurants & Leisure",
+      "close": 5.3,
+      "rel_volume": 869.9694331403331,
+      "pct_change": 73.20261437908496,
+      "ma_distance": 62.09314238965051,
+      "score": 67.24966937428427,
+      "catalyst": {
+        "date": "2026-12-17",
+        "hour": "",
+        "days_until": 1
+      }
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 3.5132,
+      "rel_volume": 562.8552075201919,
+      "pct_change": 97.37078651685393,
+      "ma_distance": 97.8710222472543,
+      "score": 59.6181734087244,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 29.285,
+      "rel_volume": 0.4526317021277416,
+      "pct_change": -1.4636608344549082,
+      "ma_distance": -279.4478997518307,
+      "score": 24.927422128032482,
+      "catalyst": null
+    },
+    {
+      "symbol": "HCAI",
+      "sector": "Machinery",
+      "close": 3.595,
+      "rel_volume": 28.515073431305105,
+      "pct_change": 45.54655870445344,
+      "ma_distance": 28.369933940367797,
+      "score": 17.80117935747829,
+      "catalyst": null
+    },
+    {
+      "symbol": "NWGL",
+      "sector": "Paper & Forest",
+      "close": 3.01,
+      "rel_volume": 6.341648248008975,
+      "pct_change": -41.891891891891895,
+      "ma_distance": 32.060984973127105,
+      "score": 16.793720708852256,
+      "catalyst": null
+    },
+    {
+      "symbol": "ALKS",
+      "sector": "Biotechnology",
+      "close": 68.67,
+      "rel_volume": 5.304574285468926,
+      "pct_change": 28.619591683835928,
+      "ma_distance": 36.35212882665091,
+      "score": 13.750497778559046,
+      "catalyst": null
+    },
+    {
+      "symbol": "XENE",
+      "sector": "Biotechnology",
+      "close": 53.535,
+      "rel_volume": 5.786152607002206,
+      "pct_change": 26.470588235294112,
+      "ma_distance": 32.89230349141728,
+      "score": 13.000598685263444,
+      "catalyst": null
+    },
+    {
+      "symbol": "FFTT",
+      "sector": "Construction",
+      "close": 7.16,
+      "rel_volume": 3.80010924345178,
+      "pct_change": -0.27855153203342026,
+      "ma_distance": 88.98053447707026,
+      "score": 12.298875624539452,
+      "catalyst": null
+    },
+    {
+      "symbol": "JBL",
+      "sector": "Electrical Equipment",
+      "close": 286.0,
+      "rel_volume": 3.009451421122049,
+      "pct_change": 20.390638154571477,
+      "ma_distance": 18.973087538817033,
+      "score": 10.841669793745513,
+      "catalyst": {
+        "date": "2026-12-16",
+        "hour": "bmo",
+        "days_until": 0
+      }
+    },
+    {
+      "symbol": "FRSX",
+      "sector": "Auto Components",
+      "close": 6.515,
+      "rel_volume": 0.2514378862718354,
+      "pct_change": 27.996070726915516,
+      "ma_distance": 52.369147294073606,
+      "score": 10.691135806696753,
+      "catalyst": null
+    },
+    {
+      "symbol": "FRVO",
+      "sector": "Utilities",
+      "close": 16.565,
+      "rel_volume": 2.4022396422747643,
+      "pct_change": 22.703703703703713,
+      "ma_distance": 44.01217126711584,
+      "score": 10.603458788654029,
+      "catalyst": null
+    },
+    {
+      "symbol": "EXK",
+      "sector": "Metals & Mining",
+      "close": 7.835,
+      "rel_volume": 4.545043475959893,
+      "pct_change": 16.940298507462686,
+      "ma_distance": 16.940298507462686,
+      "score": 9.467260284436485,
+      "catalyst": null
+    },
+    {
+      "symbol": "CRTO",
+      "sector": "Media",
+      "close": 26.5,
+      "rel_volume": 15.89145582932064,
+      "pct_change": 5.830670926517575,
+      "ma_distance": 26.524863329275,
+      "score": 8.404786183641287,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 3.65,
+      "rel_volume": 0.288920434244557,
+      "pct_change": -0.2732240437158533,
+      "ma_distance": 89.43669830000024,
+      "score": 8.376341354380754,
+      "catalyst": null
+    },
+    {
+      "symbol": "BYND",
+      "sector": "Food Products",
+      "close": 8.48,
+      "rel_volume": 1.2141334907659502,
+      "pct_change": -20.6735266604303,
+      "ma_distance": 38.11637281648276,
+      "score": 8.30101998516637,
+      "catalyst": null
+    }
+  ]
+}
