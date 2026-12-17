@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-17T17:29:42",
+  "universe_size": 2254,
+  "catalyst_flagged": 11,
+  "excluded_held": [
+    "IRDM"
+  ],
+  "shortlist": [
+    {
+      "symbol": "OCC",
+      "sector": "Communications",
+      "close": 13.01,
+      "rel_volume": 53.12872174689676,
+      "pct_change": 61.614906832298125,
+      "ma_distance": 57.35841069214721,
+      "score": 69.68783254576681,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 5.28,
+      "rel_volume": 2.3246334088926313,
+      "pct_change": 44.65753424657535,
+      "ma_distance": 186.87856560717196,
+      "score": 29.34133073136638,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 29.05,
+      "rel_volume": 0.3249571424887633,
+      "pct_change": -0.3772290809327827,
+      "ma_distance": -327.63781687105745,
+      "score": 26.457859289826743,
+      "catalyst": null
+    },
+    {
+      "symbol": "WOLF",
+      "sector": "Semiconductors",
+      "close": 29.41,
+      "rel_volume": 3.8921474003266336,
+      "pct_change": 35.905730129390015,
+      "ma_distance": 47.34468937875751,
+      "score": 19.75275769604238,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.2601,
+      "rel_volume": 2.143717216232083,
+      "pct_change": 17.3581267217631,
+      "ma_distance": 111.49650120515426,
+      "score": 15.659443306655989,
+      "catalyst": null
+    },
+    {
+      "symbol": "MLKN",
+      "sector": "Commercial Services & Supplies",
+      "close": 12.735,
+      "rel_volume": 3.3631093018093954,
+      "pct_change": -23.051359516616323,
+      "ma_distance": -33.6736022499414,
+      "score": 15.29460882548996,
+      "catalyst": null
+    },
+    {
+      "symbol": "TROO",
+      "sector": "Electrical Equipment",
+      "close": 3.54,
+      "rel_volume": 1.6121694294513067,
+      "pct_change": 20.819112627986343,
+      "ma_distance": 102.60409214479897,
+      "score": 14.644667706058726,
+      "catalyst": null
+    },
+    {
+      "symbol": "MEI",
+      "sector": "Electrical Equipment",
+      "close": 7.83,
+      "rel_volume": 1.4385465933127284,
+      "pct_change": 38.0952380952381,
+      "ma_distance": -17.02432045779684,
+      "score": 12.196044546688956,
+      "catalyst": null
+    },
+    {
+      "symbol": "MRNA",
+      "sector": "Biotechnology",
+      "close": 268.37,
+      "rel_volume": 2.814810342700842,
+      "pct_change": 21.527872118824433,
+      "ma_distance": 16.17158001703378,
+      "score": 10.902339858298122,
+      "catalyst": null
+    },
+    {
+      "symbol": "AGLT",
+      "sector": "N/A",
+      "close": 12.5579,
+      "rel_volume": 1.306553772637979,
+      "pct_change": 22.158560311284056,
+      "ma_distance": 52.24003636914686,
+      "score": 10.344334266635284,
+      "catalyst": null
+    },
+    {
+      "symbol": "GRAL",
+      "sector": "Biotechnology",
+      "close": 91.82,
+      "rel_volume": 3.1717130249681995,
+      "pct_change": -7.560656397865706,
+      "ma_distance": -11.859639691959902,
+      "score": 8.962572221581773,
+      "catalyst": null
+    },
+    {
+      "symbol": "BNAI",
+      "sector": "Technology",
+      "close": 17.37,
+      "rel_volume": 0.23604001743481165,
+      "pct_change": 19.875776397515533,
+      "ma_distance": 52.582572030920595,
+      "score": 8.939561645274269,
+      "catalyst": null
+    },
+    {
+      "symbol": "KYTX",
+      "sector": "Biotechnology",
+      "close": 5.98,
+      "rel_volume": 1.6268042633252364,
+      "pct_change": 20.564516129032267,
+      "ma_distance": 29.49328713728887,
+      "score": 8.888478106341003,
+      "catalyst": null
+    },
+    {
+      "symbol": "MB",
+      "sector": "Hotels, Restaurants & Leisure",
+      "close": 4.87,
+      "rel_volume": 0.34732817960699935,
+      "pct_change": -7.414448669201515,
+      "ma_distance": 45.79856147415218,
+      "score": 8.273977126233689,
+      "catalyst": {
+        "date": "2026-12-17",
+        "hour": "",
+        "days_until": 0
+      }
+    },
+    {
+      "symbol": "USDE",
+      "sector": "Technology",
+      "close": 5.215,
+      "rel_volume": 1.6969840263553715,
+      "pct_change": 17.986425339366516,
+      "ma_distance": 25.398256687706656,
+      "score": 8.038504158624264,
+      "catalyst": null
+    }
+  ]
+}
