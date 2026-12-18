@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-18T17:12:17",
+  "universe_size": 2274,
+  "catalyst_flagged": 4,
+  "excluded_held": [],
+  "shortlist": [
+    {
+      "symbol": "JUNS",
+      "sector": "Pharmaceuticals",
+      "close": 3.8603,
+      "rel_volume": 43.56116673752715,
+      "pct_change": 285.6443556443557,
+      "ma_distance": 235.68555838170394,
+      "score": 109.36111608337244,
+      "catalyst": null
+    },
+    {
+      "symbol": "IP",
+      "sector": "Packaging",
+      "close": 29.615,
+      "rel_volume": 0.2936577042923302,
+      "pct_change": 0.9028960817717103,
+      "ma_distance": -422.9200741467669,
+      "score": 29.609968406274383,
+      "catalyst": null
+    },
+    {
+      "symbol": "ATER",
+      "sector": "Consumer products",
+      "close": 3.3684,
+      "rel_volume": 2.2241209813333995,
+      "pct_change": 22.04347826086957,
+      "ma_distance": 114.54777070063696,
+      "score": 14.430279027319052,
+      "catalyst": null
+    },
+    {
+      "symbol": "CABO",
+      "sector": "Media",
+      "close": 3.94,
+      "rel_volume": 1.1887167901454674,
+      "pct_change": 56.97211155378488,
+      "ma_distance": 65.96461668070769,
+      "score": 13.648684043005968,
+      "catalyst": null
+    },
+    {
+      "symbol": "PWP",
+      "sector": "Financial Services",
+      "close": 7.62,
+      "rel_volume": 3.468423889503887,
+      "pct_change": -19.789473684210527,
+      "ma_distance": -32.98153034300792,
+      "score": 12.317403383126404,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 3.8601,
+      "rel_volume": 0.7026318104416601,
+      "pct_change": -26.892045454545453,
+      "ma_distance": 91.9492789656887,
+      "score": 10.862309455175236,
+      "catalyst": null
+    },
+    {
+      "symbol": "PRGS",
+      "sector": "Technology",
+      "close": 29.9801,
+      "rel_volume": 2.794629986070865,
+      "pct_change": -19.538110574342454,
+      "ma_distance": -22.707796225636788,
+      "score": 9.833571677169143,
+      "catalyst": null
+    },
+    {
+      "symbol": "BB",
+      "sector": "Technology",
+      "close": 13.4499,
+      "rel_volume": 2.6838603243973873,
+      "pct_change": 14.858240819812114,
+      "ma_distance": 34.24393652061084,
+      "score": 8.96888191754977,
+      "catalyst": null
+    },
+    {
+      "symbol": "IQMX",
+      "sector": "Technology",
+      "close": 14.45,
+      "rel_volume": 2.2794989968438952,
+      "pct_change": 7.116382505559667,
+      "ma_distance": 61.18687079952036,
+      "score": 8.636212095946266,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.415,
+      "rel_volume": 0.09151322084873988,
+      "pct_change": 0.7990867579908708,
+      "ma_distance": 105.8020803956621,
+      "score": 7.619073382773905,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 6.745,
+      "rel_volume": 0.15450043432747082,
+      "pct_change": 10.212418300653594,
+      "ma_distance": 75.58245477027204,
+      "score": 6.664983631636234,
+      "catalyst": null
+    },
+    {
+      "symbol": "XNDU",
+      "sector": "Technology",
+      "close": 3.832,
+      "rel_volume": 1.0187167851784442,
+      "pct_change": 14.047619047619047,
+      "ma_distance": 55.40910473486769,
+      "score": 6.3018951844102,
+      "catalyst": null
+    },
+    {
+      "symbol": "PSQL",
+      "sector": "Technology",
+      "close": 7.505,
+      "rel_volume": 1.2364755635451288,
+      "pct_change": 7.2142857142857135,
+      "ma_distance": 62.252729434655684,
+      "score": 6.040795337789205,
+      "catalyst": null
+    },
+    {
+      "symbol": "OCC",
+      "sector": "Communications",
+      "close": 12.86,
+      "rel_volume": 0.6398851555173933,
+      "pct_change": 0.0,
+      "ma_distance": 52.34710499037464,
+      "score": 6.019306324267589,
+      "catalyst": {
+        "date": "2026-12-21",
+        "hour": "",
+        "days_until": 3
+      }
+    },
+    {
+      "symbol": "WOLF",
+      "sector": "Semiconductors",
+      "close": 31.81,
+      "rel_volume": 0.9234918094211715,
+      "pct_change": 7.538877620013524,
+      "ma_distance": 56.69950738916255,
+      "score": 5.313786150201448,
+      "catalyst": null
+    }
+  ]
+}
