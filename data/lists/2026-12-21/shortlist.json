@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-21T20:39:32",
+  "universe_size": 2383,
+  "catalyst_flagged": 1,
+  "excluded_held": [
+    "MLYS"
+  ],
+  "shortlist": [
+    {
+      "symbol": "CSBR",
+      "sector": "Life Sciences Tools & Services",
+      "close": 13.7801,
+      "rel_volume": 3077.5881893521937,
+      "pct_change": 104.14962962962962,
+      "ma_distance": 171.9443485125068,
+      "score": 94.96741925744841,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 5.365,
+      "rel_volume": 0.5389058887802097,
+      "pct_change": 12.947368421052635,
+      "ma_distance": 148.37962962962962,
+      "score": 16.342051599530446,
+      "catalyst": null
+    },
+    {
+      "symbol": "CARS",
+      "sector": "Media",
+      "close": 16.94,
+      "rel_volume": 12.588199908084059,
+      "pct_change": 32.03429462197974,
+      "ma_distance": 32.04973301633083,
+      "score": 15.231485841095395,
+      "catalyst": null
+    },
+    {
+      "symbol": "SVAQ",
+      "sector": "N/A",
+      "close": 6.6899,
+      "rel_volume": 0.49418930057903465,
+      "pct_change": -35.36328502415459,
+      "ma_distance": -35.033746054867684,
+      "score": 12.552122242650261,
+      "catalyst": null
+    },
+    {
+      "symbol": "VKTX",
+      "sector": "Biotechnology",
+      "close": 28.089,
+      "rel_volume": 3.190651980189383,
+      "pct_change": -27.568334192882936,
+      "ma_distance": -18.31149757892135,
+      "score": 12.031757327933377,
+      "catalyst": null
+    },
+    {
+      "symbol": "AGLT",
+      "sector": "N/A",
+      "close": 15.735,
+      "rel_volume": 1.8213793094798894,
+      "pct_change": 16.641957005189024,
+      "ma_distance": 76.94189086615502,
+      "score": 11.828511466555945,
+      "catalyst": null
+    },
+    {
+      "symbol": "ATER",
+      "sector": "Consumer products",
+      "close": 3.39,
+      "rel_volume": 1.443044453358474,
+      "pct_change": 9.003215434083609,
+      "ma_distance": 102.32766338406446,
+      "score": 11.561634164064813,
+      "catalyst": null
+    },
+    {
+      "symbol": "RETO",
+      "sector": "Construction",
+      "close": 6.7102,
+      "rel_volume": 1.0026733255328173,
+      "pct_change": 5.2580392156862805,
+      "ma_distance": -96.94766145980222,
+      "score": 10.069800369308606,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 7.15,
+      "rel_volume": 0.1962637622729762,
+      "pct_change": 8.662613981762922,
+      "ma_distance": 79.62567516643638,
+      "score": 9.101689265562428,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.32,
+      "rel_volume": 0.02226279587514327,
+      "pct_change": -3.3557046979865652,
+      "ma_distance": 89.26491173113868,
+      "score": 8.825108732705953,
+      "catalyst": null
+    },
+    {
+      "symbol": "ASTS",
+      "sector": "Telecommunication",
+      "close": 32.54,
+      "rel_volume": 3.045703230439073,
+      "pct_change": 15.718349928876238,
+      "ma_distance": 23.879318549538393,
+      "score": 8.706444725652577,
+      "catalyst": null
+    },
+    {
+      "symbol": "JLHL",
+      "sector": "Construction",
+      "close": 14.28,
+      "rel_volume": 0.09848325088100207,
+      "pct_change": -0.6263048016701452,
+      "ma_distance": 89.64521205601703,
+      "score": 8.15315482506888,
+      "catalyst": null
+    },
+    {
+      "symbol": "YAAS",
+      "sector": "Technology",
+      "close": 3.36,
+      "rel_volume": 0.056732150770704676,
+      "pct_change": -25.49889135254989,
+      "ma_distance": -12.670678790540876,
+      "score": 8.015219181515109,
+      "catalyst": null
+    },
+    {
+      "symbol": "CHPT",
+      "sector": "Electrical Equipment",
+      "close": 13.155,
+      "rel_volume": 1.4108596778285174,
+      "pct_change": 10.919055649241146,
+      "ma_distance": 48.989183985503146,
+      "score": 7.245556825995408,
+      "catalyst": null
+    },
+    {
+      "symbol": "CYPH",
+      "sector": "Biotechnology",
+      "close": 9.145,
+      "rel_volume": 0.6443853182727346,
+      "pct_change": -13.969896519285053,
+      "ma_distance": -35.83806917841858,
+      "score": 7.097999321407243,
+      "catalyst": null
+    }
+  ]
+}
