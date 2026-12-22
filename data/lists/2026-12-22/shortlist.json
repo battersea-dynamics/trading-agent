@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-22T18:35:05",
+  "universe_size": 2359,
+  "catalyst_flagged": 1,
+  "excluded_held": [],
+  "shortlist": [
+    {
+      "symbol": "WYY",
+      "sector": "Technology",
+      "close": 10.98,
+      "rel_volume": 50.66293926814344,
+      "pct_change": 25.485714285714288,
+      "ma_distance": 42.35705950991834,
+      "score": 65.41874755664153,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 6.4,
+      "rel_volume": 0.5885875849392926,
+      "pct_change": 21.67300380228138,
+      "ma_distance": 174.03125669021625,
+      "score": 26.05605140240035,
+      "catalyst": null
+    },
+    {
+      "symbol": "RETO",
+      "sector": "Construction",
+      "close": 5.53,
+      "rel_volume": 0.24450306570187635,
+      "pct_change": -16.966966966966964,
+      "ma_distance": -97.367869926129,
+      "score": 15.971028094789832,
+      "catalyst": null
+    },
+    {
+      "symbol": "CSBR",
+      "sector": "Life Sciences Tools & Services",
+      "close": 11.54,
+      "rel_volume": 0.9037852223140681,
+      "pct_change": -11.908396946564888,
+      "ma_distance": 109.61809182144316,
+      "score": 15.723637851882653,
+      "catalyst": null
+    },
+    {
+      "symbol": "CGEM",
+      "sector": "Biotechnology",
+      "close": 7.32,
+      "rel_volume": 3.5218759905112256,
+      "pct_change": -17.381489841986447,
+      "ma_distance": -27.639383155397386,
+      "score": 15.380081227409981,
+      "catalyst": null
+    },
+    {
+      "symbol": "BIOA",
+      "sector": "Pharmaceuticals",
+      "close": 5.1021,
+      "rel_volume": 2.768488666534261,
+      "pct_change": -24.188707280832098,
+      "ma_distance": -12.844209087803213,
+      "score": 14.486117088766944,
+      "catalyst": null
+    },
+    {
+      "symbol": "MP",
+      "sector": "Metals & Mining",
+      "close": 40.795,
+      "rel_volume": 3.093286654284991,
+      "pct_change": 13.857102986324318,
+      "ma_distance": 11.894345625848569,
+      "score": 11.861690789010252,
+      "catalyst": null
+    },
+    {
+      "symbol": "EUDA",
+      "sector": "Health Care",
+      "close": 6.2923,
+      "rel_volume": 0.6942571505664424,
+      "pct_change": 9.717523975588485,
+      "ma_distance": 60.77419354838709,
+      "score": 10.25926575246529,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 5.745,
+      "rel_volume": 0.19639952964457327,
+      "pct_change": -17.219020172910664,
+      "ma_distance": 36.850881372081965,
+      "score": 9.815321399296966,
+      "catalyst": null
+    },
+    {
+      "symbol": "FLO",
+      "sector": "Food Products",
+      "close": 5.325,
+      "rel_volume": 1.5323724622568378,
+      "pct_change": 16.7763157894737,
+      "ma_distance": 18.219054913583527,
+      "score": 9.748767815104774,
+      "catalyst": null
+    },
+    {
+      "symbol": "ATER",
+      "sector": "Consumer products",
+      "close": 3.38,
+      "rel_volume": 0.7881373735858869,
+      "pct_change": -0.29498525073746995,
+      "ma_distance": 88.51087562744004,
+      "score": 9.565788009587404,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.41,
+      "rel_volume": 0.014191225440595175,
+      "pct_change": -1.3422818791946223,
+      "ma_distance": 82.45645972408114,
+      "score": 8.913124996076133,
+      "catalyst": null
+    },
+    {
+      "symbol": "AGLT",
+      "sector": "Machinery",
+      "close": 16.18,
+      "rel_volume": 1.3521400156496026,
+      "pct_change": 0.061842918985763815,
+      "ma_distance": 71.96758336654707,
+      "score": 8.763981879437994,
+      "catalyst": null
+    },
+    {
+      "symbol": "PEPG",
+      "sector": "Biotechnology",
+      "close": 5.025,
+      "rel_volume": 1.2261361803523612,
+      "pct_change": 14.726027397260285,
+      "ma_distance": 13.335212855934605,
+      "score": 7.760522881092788,
+      "catalyst": null
+    },
+    {
+      "symbol": "IQMX",
+      "sector": "Technology",
+      "close": 14.26,
+      "rel_volume": 0.5413510490693307,
+      "pct_change": 5.395417590539545,
+      "ma_distance": 47.12027030512496,
+      "score": 7.157796799739488,
+      "catalyst": null
+    }
+  ]
+}
