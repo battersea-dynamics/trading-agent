@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-23T18:29:29",
+  "universe_size": 2351,
+  "catalyst_flagged": 0,
+  "excluded_held": [
+    "ALM",
+    "MP"
+  ],
+  "shortlist": [
+    {
+      "symbol": "CLRO",
+      "sector": "Communications",
+      "close": 5.55,
+      "rel_volume": 183.08346906259422,
+      "pct_change": 39.79848866498739,
+      "ma_distance": 40.01892147587511,
+      "score": 65.67385745883784,
+      "catalyst": null
+    },
+    {
+      "symbol": "EHGO",
+      "sector": "Commercial Services & Supplies",
+      "close": 3.6,
+      "rel_volume": 27.849478874494565,
+      "pct_change": 150.00000000000003,
+      "ma_distance": 89.39892147836382,
+      "score": 58.45397834108077,
+      "catalyst": null
+    },
+    {
+      "symbol": "RETO",
+      "sector": "Construction",
+      "close": 6.59,
+      "rel_volume": 26.910175552602297,
+      "pct_change": 39.02953586497889,
+      "ma_distance": -96.6935597166195,
+      "score": 31.58521886942597,
+      "catalyst": null
+    },
+    {
+      "symbol": "CRML",
+      "sector": "Metals & Mining",
+      "close": 3.405,
+      "rel_volume": 5.0757608163697805,
+      "pct_change": 35.11904761904761,
+      "ma_distance": 27.2065004202858,
+      "score": 17.023641739793387,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 5.59,
+      "rel_volume": 0.1942511477409907,
+      "pct_change": -12.106918238993718,
+      "ma_distance": 118.27411167512692,
+      "score": 16.28895891067061,
+      "catalyst": null
+    },
+    {
+      "symbol": "ALOY",
+      "sector": "Metals & Mining",
+      "close": 5.1,
+      "rel_volume": 2.331618647708281,
+      "pct_change": 29.113924050632896,
+      "ma_distance": 29.721480351011063,
+      "score": 12.598218154952047,
+      "catalyst": null
+    },
+    {
+      "symbol": "USAR",
+      "sector": "Metals & Mining",
+      "close": 6.83,
+      "rel_volume": 4.015985219310384,
+      "pct_change": 22.401433691756274,
+      "ma_distance": 8.343908629441621,
+      "score": 11.475839809120878,
+      "catalyst": null
+    },
+    {
+      "symbol": "CSBR",
+      "sector": "Life Sciences Tools & Services",
+      "close": 10.015,
+      "rel_volume": 0.16955744567648473,
+      "pct_change": -11.606354810238301,
+      "ma_distance": 71.36501689694998,
+      "score": 10.92512909018068,
+      "catalyst": null
+    },
+    {
+      "symbol": "HUBG",
+      "sector": "Logistics & Transportation",
+      "close": 17.275,
+      "rel_volume": 2.9508732291136712,
+      "pct_change": -15.895813047711785,
+      "ma_distance": -18.983245594494147,
+      "score": 9.538895719321232,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.63,
+      "rel_volume": 0.03632794802603468,
+      "pct_change": 1.3129102844638865,
+      "ma_distance": 81.67442608734889,
+      "score": 9.37935575828133,
+      "catalyst": null
+    },
+    {
+      "symbol": "ATER",
+      "sector": "Consumer products",
+      "close": 3.35,
+      "rel_volume": 0.3533980035765466,
+      "pct_change": -2.898550724637684,
+      "ma_distance": 75.94537815126051,
+      "score": 9.22317048731617,
+      "catalyst": null
+    },
+    {
+      "symbol": "EUDA",
+      "sector": "Health Care",
+      "close": 5.67,
+      "rel_volume": 0.14411299052883741,
+      "pct_change": -5.500000000000002,
+      "ma_distance": 66.26347042005717,
+      "score": 8.841893587784112,
+      "catalyst": null
+    },
+    {
+      "symbol": "UUUU",
+      "sector": "Energy",
+      "close": 6.95,
+      "rel_volume": 2.4739842412443727,
+      "pct_change": 14.121510673234816,
+      "ma_distance": 22.305323361196656,
+      "score": 8.288992575717328,
+      "catalyst": null
+    },
+    {
+      "symbol": "NWCL",
+      "sector": "Electrical Equipment",
+      "close": 3.2676,
+      "rel_volume": 0.98215473591989,
+      "pct_change": 22.38202247191011,
+      "ma_distance": 22.19895287958115,
+      "score": 8.035473481409717,
+      "catalyst": null
+    },
+    {
+      "symbol": "AIIO",
+      "sector": "Automobiles",
+      "close": 8.28,
+      "rel_volume": 9.115971961627372,
+      "pct_change": 2.85714285714284,
+      "ma_distance": -4.492761981659862,
+      "score": 7.671018829097839,
+      "catalyst": null
+    }
+  ]
+}
