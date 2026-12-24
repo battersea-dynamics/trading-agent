@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-24T18:08:39",
+  "universe_size": 2345,
+  "catalyst_flagged": 0,
+  "excluded_held": [],
+  "shortlist": [
+    {
+      "symbol": "SGLY",
+      "sector": "Transportation Infrastructure",
+      "close": 4.24,
+      "rel_volume": 955.605516313091,
+      "pct_change": 126.7379679144385,
+      "ma_distance": 44.98824535157086,
+      "score": 88.2163936709787,
+      "catalyst": null
+    },
+    {
+      "symbol": "XIFR",
+      "sector": "Utilities",
+      "close": 10.78,
+      "rel_volume": 11.279312458233752,
+      "pct_change": 95.6442831215971,
+      "ma_distance": 83.17757009345794,
+      "score": 37.08681486134269,
+      "catalyst": null
+    },
+    {
+      "symbol": "JUNS",
+      "sector": "Pharmaceuticals",
+      "close": 3.91,
+      "rel_volume": 2.696356956412524,
+      "pct_change": 32.99319727891157,
+      "ma_distance": 175.40544823821514,
+      "score": 29.65999277768125,
+      "catalyst": null
+    },
+    {
+      "symbol": "NUCL",
+      "sector": "Energy",
+      "close": 3.54,
+      "rel_volume": 16.899922156135915,
+      "pct_change": 48.11715481171547,
+      "ma_distance": 49.90472157526996,
+      "score": 21.999189365912716,
+      "catalyst": null
+    },
+    {
+      "symbol": "EHGO",
+      "sector": "Commercial Services & Supplies",
+      "close": 3.44,
+      "rel_volume": 3.4476198278895036,
+      "pct_change": 22.41992882562277,
+      "ma_distance": 74.02301757936007,
+      "score": 16.889925830014548,
+      "catalyst": null
+    },
+    {
+      "symbol": "CMRC",
+      "sector": "Technology",
+      "close": 4.16,
+      "rel_volume": 47.101916400624084,
+      "pct_change": 28.000000000000004,
+      "ma_distance": 23.42382435840381,
+      "score": 15.63363533968851,
+      "catalyst": null
+    },
+    {
+      "symbol": "AGLT",
+      "sector": "Machinery",
+      "close": 17.86,
+      "rel_volume": 2.38200386545652,
+      "pct_change": 22.83356258596974,
+      "ma_distance": 72.33144373416958,
+      "score": 15.14970253986744,
+      "catalyst": null
+    },
+    {
+      "symbol": "SPWR",
+      "sector": "Electrical Equipment",
+      "close": 7.19,
+      "rel_volume": 0.43505109605120507,
+      "pct_change": 28.622540250447237,
+      "ma_distance": 60.080151397083384,
+      "score": 13.36099142318885,
+      "catalyst": null
+    },
+    {
+      "symbol": "FLD",
+      "sector": "Financial Services",
+      "close": 9.8,
+      "rel_volume": 0.437403973601924,
+      "pct_change": 28.1045751633987,
+      "ma_distance": 41.26533377538812,
+      "score": 11.128778506626961,
+      "catalyst": null
+    },
+    {
+      "symbol": "SKIL",
+      "sector": "Professional Services",
+      "close": 4.77,
+      "rel_volume": 0.10650405787995956,
+      "pct_change": -6.83593750000001,
+      "ma_distance": 75.14228015421331,
+      "score": 10.142045028997941,
+      "catalyst": null
+    },
+    {
+      "symbol": "PPCB",
+      "sector": "Biotechnology",
+      "close": 4.01,
+      "rel_volume": 0.015935254615731212,
+      "pct_change": -13.94849785407726,
+      "ma_distance": 49.14159897646463,
+      "score": 8.980819741863852,
+      "catalyst": null
+    },
+    {
+      "symbol": "EUDA",
+      "sector": "Health Care",
+      "close": 5.46,
+      "rel_volume": 0.09145208555759557,
+      "pct_change": 1.675977653631282,
+      "ma_distance": 69.10569105691056,
+      "score": 7.783439106942322,
+      "catalyst": null
+    },
+    {
+      "symbol": "QXL",
+      "sector": "Media",
+      "close": 3.96,
+      "rel_volume": 0.660783912931326,
+      "pct_change": 15.451895043731772,
+      "ma_distance": 37.523875672859866,
+      "score": 7.597599310413843,
+      "catalyst": null
+    },
+    {
+      "symbol": "CSBR",
+      "sector": "Life Sciences Tools & Services",
+      "close": 9.83,
+      "rel_volume": 0.06935672639019402,
+      "pct_change": -1.3547415955845437,
+      "ma_distance": 60.686554965263596,
+      "score": 7.183036791719162,
+      "catalyst": null
+    },
+    {
+      "symbol": "MOVE",
+      "sector": "Technology",
+      "close": 3.99,
+      "rel_volume": 1.8148097684096902,
+      "pct_change": 16.3265306122449,
+      "ma_distance": 21.07419208010926,
+      "score": 6.940265738583266,
+      "catalyst": null
+    }
+  ]
+}
